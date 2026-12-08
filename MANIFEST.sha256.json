@@ -7,6 +7,10 @@
   "bytes": 548,
   "sha256": "7e25ed5e1fcbf69c75b3127592e8dfe5a067812947cadc7e5aa8c7a9aa8b0031"
  },
+ ".github/FUNDING.yml": {
+  "bytes": 18,
+  "sha256": "d6dae1cf38e281eabc89a5406dbb727897ecc20c0c4871e4f16f481067e5aa0f"
+ },
  ".github/ISSUE_TEMPLATE/bug_report.md": {
   "bytes": 696,
   "sha256": "49d13d67d71a87c403be97876e237d8901ec0ddf5c741f12cb033073d392f6cb"
